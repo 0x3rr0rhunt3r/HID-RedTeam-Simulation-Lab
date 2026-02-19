@@ -1,0 +1,9 @@
+REM Sample educational payload (simulation only)
+DEFAULT_DELAY 200
+DELAY 1000
+STRING Hello from HID lab
+ENTER
+GUI r
+DELAY 500
+STRING notepad
+ENTER
